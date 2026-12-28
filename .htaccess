@@ -1,0 +1,12 @@
+# Keep the legacy single-file backup out of the public web root.
+<IfModule mod_authz_core.c>
+    <FilesMatch "(?i)backup">
+        Require all denied
+    </FilesMatch>
+</IfModule>
+<IfModule !mod_authz_core.c>
+    <FilesMatch "(?i)backup">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+</IfModule>

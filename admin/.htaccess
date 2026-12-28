@@ -1,0 +1,4 @@
+# The admin panel is private: keep it out of search engines entirely.
+<IfModule mod_headers.c>
+    Header set X-Robots-Tag "noindex, nofollow"
+</IfModule>

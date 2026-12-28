@@ -1,0 +1,19 @@
+# ---------------------------------------------------------------------------
+# Runtime state written by the admin panel: admin account, settings, sources,
+# shelves, pages and visitor requests. Never commit this data.
+# ---------------------------------------------------------------------------
+/data/*
+!/data/.htaccess
+
+# File cache, rebuilt on demand. Keep the deny-all .htaccess guard.
+/cache/*
+!/cache/.htaccess
+
+# Local editor and OS noise
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
